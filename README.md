@@ -1,159 +1,131 @@
 # Customer Churn Analysis
 
-Customer churn analysis using Python, Pandas, and data visualization to understand customer behavior and identify patterns associated with customer churn.
+A Python-based customer churn analysis project that explores banking customer behavior, identifies churn patterns, and generates business-focused insights using data analysis and visualization.
 
 ## 📊 Project Overview
 
-Customer churn is an important business problem for banks and other customer-focused organizations. Losing existing customers can impact revenue and long-term business growth.
+Customer churn is an important business problem for banks and other customer-focused organizations. Losing existing customers can negatively impact revenue, customer lifetime value, and long-term business growth.
 
-This project analyzes banking customer data to explore churn patterns and understand how customer characteristics and account-related factors differ between churned and retained customers.
+This project analyzes banking customer data to understand customer churn patterns and identify customer segments associated with higher churn rates.
 
-The analysis is performed using Python and focuses on data cleaning, exploratory data analysis, visualization, and business insight generation.
+The analysis uses Python to perform data preparation, exploratory data analysis, churn-rate analysis, and data visualization.
 
 ## 🎯 Objectives
 
 - Analyze overall customer churn
-- Understand the characteristics of churned customers
 - Compare churned and retained customers
-- Identify patterns associated with customer churn
-- Explore customer demographics and account characteristics
-- Generate actionable business insights
+- Identify customer segments with higher churn rates
+- Analyze churn across different age groups
+- Compare churn rates by gender
+- Explore the relationship between number of products and churn
+- Analyze churn across credit score groups
+- Generate business-oriented insights
 - Support data-driven customer retention strategies
 
 ## 🛠️ Tech Stack
 
 - **Python** — Data analysis and programming
-- **Jupyter Notebook** — Interactive analysis
 - **Pandas** — Data manipulation and analysis
 - **NumPy** — Numerical operations
 - **Matplotlib** — Data visualization
 - **Seaborn** — Statistical visualization
-- **CSV** — Dataset
+- **Jupyter Notebook** — Interactive analysis
+- **CSV** — Dataset format
 
 ## 🔍 Analysis Process
 
 The project follows a structured data analysis workflow:
 
-1. **Data Loading**
-   - Load the customer churn dataset
-   - Inspect the available variables and records
+### 1. Data Loading
+- Load the banking customer churn dataset
+- Inspect the available records and variables
 
-2. **Data Understanding**
-   - Examine dataset structure
-   - Identify data types
-   - Check for missing values and duplicates
-   - Review descriptive statistics
+### 2. Data Understanding
+- Examine dataset structure and data types
+- Review descriptive statistics
+- Check data quality
+- Inspect customer and account-related attributes
 
-3. **Data Cleaning**
-   - Handle data quality issues
-   - Prepare variables for analysis
-   - Ensure the dataset is suitable for exploratory analysis
+### 3. Data Cleaning
+- Check for missing values
+- Check for duplicate records
+- Prepare variables for analysis
+- Ensure the dataset is suitable for exploratory analysis
 
-4. **Exploratory Data Analysis**
-   - Analyze customer characteristics
-   - Compare churned and retained customers
-   - Explore relationships between customer attributes and churn
+### 4. Exploratory Data Analysis
+- Analyze overall customer churn
+- Compare churned and retained customers
+- Explore customer demographics
+- Analyze account-related characteristics
+- Calculate churn rates across customer segments
 
-5. **Data Visualization**
-   - Create charts to identify important patterns
-   - Compare customer groups
-   - Visualize churn-related trends
+### 5. Data Visualization
+The analysis uses visualizations to identify and communicate important churn patterns.
 
-6. **Business Insights**
-   - Identify important customer segments
-   - Highlight patterns associated with churn
-   - Translate analytical findings into business insights
+### 6. Business Insights
+The findings are interpreted from a business perspective to identify customer groups that may require further investigation and retention efforts.
 
-## 📈 Key Analysis Areas
+## 📈 Key Analysis
 
-The analysis explores customer churn across areas such as:
+### Customer Churn Distribution
 
-- Customer demographics
-- Customer activity
-- Account characteristics
-- Banking-related attributes
-- Customer segments
-- Churned vs. retained customers
+The analysis compares customers who stayed with the bank against customers who churned.
+
+![Customer Churn Distribution](results/churn_distribution.png)
+
+### Churn Rate by Age Group
+
+Churn rates are compared across different age groups to identify segments with relatively higher customer attrition.
+
+![Churn Rate by Age Group](results/churn_by_age_group.png)
+
+### Churn Rate by Gender
+
+The analysis compares churn rates between female and male customers.
+
+![Churn Rate by Gender](results/churn_by_gender.png)
+
+### Churn Rate by Number of Products
+
+The analysis examines how churn rates vary based on the number of products held by customers.
+
+![Churn Rate by Products](results/churn_by_products.png)
+
+### Churn Rate by Credit Score
+
+Churn rates are compared across different credit score groups.
+
+![Churn Rate by Credit Score](results/churn_by_credit_score.png)
 
 ## 💡 Business Value
 
 The analysis can help organizations:
 
-- Understand customer churn behavior
-- Identify customer groups that require attention
-- Develop targeted retention strategies
-- Improve customer engagement
+- Identify customer segments with higher churn
+- Understand customer churn patterns
+- Prioritize customer retention efforts
+- Improve customer engagement strategies
 - Support data-driven decision-making
-- Reduce potential customer loss
+- Investigate potential factors associated with customer attrition
 
 ## 📁 Project Structure
 
 ```text
 Customer-Churn-Analysis/
 │
-├── README.md
+├── data/
+│   └── Bank_Churn.csv
+│
+├── results/
+│   ├── README.md
+│   ├── churn_distribution.png
+│   ├── churn_by_age_group.png
+│   ├── churn_by_gender.png
+│   ├── churn_by_products.png
+│   └── churn_by_credit_score.png
 │
 ├── Customer_Churn_Analysis.ipynb
-│
 ├── customer_churn_analysis.py
-│
-└── data/
-    └── Bank_Churn.csv
-```
-
-## 🚀 How to Run the Project
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/MaheshKumarS16/customer-churn-analysis.git
-```
-
-### 2. Navigate to the project directory
-
-```bash
-cd customer-churn-analysis
-```
-
-### 3. Install the required libraries
-
-```bash
-pip install pandas numpy matplotlib seaborn jupyter
-```
-
-### 4. Open the Jupyter Notebook
-
-```bash
-jupyter notebook
-```
-
-Open:
-
-```text
-Customer_Churn_Analysis.ipynb
-```
-
-### 5. Run the analysis
-
-Run the notebook cells sequentially to reproduce the analysis and visualizations.
-
-## 📂 Dataset
-
-The dataset used for the analysis is stored in:
-
-```text
-data/Bank_Churn.csv
-```
-
-The dataset contains banking customer information used to analyze customer churn behavior.
-
-## 📌 Project Type
-
-**Data Analysis | Exploratory Data Analysis | Customer Churn Analysis**
-
-## 👤 Author
-
-**Mahesh Kumar S16**
-
-GitHub:  
-https://github.com/MaheshKumarS16
+├── requirements.txt
+├── .gitignore
+└── README.md
