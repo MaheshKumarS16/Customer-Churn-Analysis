@@ -129,3 +129,20 @@ Customer-Churn-Analysis/
 ├── requirements.txt
 ├── .gitignore
 └── README.md
+
+
+## 📊 Key Findings
+
+The analysis identified several patterns in customer churn:
+
+- Customers in older age groups showed significantly higher churn rates.
+- Female customers had a higher churn rate than male customers in the analyzed dataset.
+- Customers with 3 or 4 products showed substantially higher churn rates.
+- Customers with lower credit scores showed comparatively higher churn rates.
+- The overall analysis highlights specific customer segments that may require targeted retention strategies.
+
+## 📌 Conclusion
+
+This project demonstrates how Python-based exploratory data analysis can be used to understand customer churn and identify high-risk customer segments.
+
+The findings can help businesses develop targeted customer retention strategies and make more informed, data-driven decisions.
